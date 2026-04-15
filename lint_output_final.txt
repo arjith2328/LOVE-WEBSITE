@@ -1,0 +1,10 @@
+﻿
+C:\Users\ARJITH\OneDrive\Documents\Love\src\App.jsx
+   1:28  error    'useMemo' is defined but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+   2:10  error    'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u          no-unused-vars
+  51:5   warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/purity')
+  53:5   warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/purity')
+
+Γ£û 4 problems (2 errors, 2 warnings)
+  0 errors and 2 warnings potentially fixable with the `--fix` option.
+
